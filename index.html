@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prijith Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h2 class="logo">Prijith</h2>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+  <div class="hero-left">
+    <h3>Hi, I'm</h3>
+    <h1>Prijith Kumar P R</h1>
+    <h2>Frontend Developer</h2>
+
+    <p>        I create clean, modern, and responsive web interfaces.
+        Passionate about turning ideas into interactive user experiences..</p>
+
+    <div class="hero-buttons">
+      <button onclick="scrollToSection('projects')">View Projects</button>
+      <a href="resume.pdf" download>
+        <button class="outline">Download Resume</button>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img src="images/remove.png" alt="Prijith">
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about-edu">
+
+  <!-- LEFT: ABOUT -->
+  <div class="about-box">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate Computer Science Engineering student with a strong
+      interest in frontend development and real-world problem solving.
+      I enjoy building clean and user-friendly web experiences.
+    </p>
+  </div>
+
+  <!-- RIGHT: EDUCATION -->
+  <div class="edu-box">
+    <h2>Education</h2>
+
+    <div class="edu-item">
+      <h3>BTech Computer Science</h3>
+      <span>Mohandas College of Engineering
+        and Technology | 2026 – Present</span>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <div class="exp-container">
+
+    <div class="exp-card">
+      <h3>µLearn Co-Lead – Gravity IEDC</h3>
+      <span>2026 – Present</span>
+      <p>
+        Organizing tech events, leading student initiatives, and promoting innovation.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects-container">
+
+    <div class="card">
+      <h3>Smart Water Bottle 💧</h3>
+      <p>
+        A smart hydration system with a mobile UI that tracks water intake and reminds users.
+      </p>
+      <p><strong>Tech:</strong> Figma, UI/UX</p>
+
+      <div class="project-links">
+        <a href="https://gamma.app/signin?redirect_to=https%3A%2F%2Fgamma.app%2Fdocs%2FHydrate-Smart-A-Connected-Water-Bottle-for-Student-Success-d15a18f55v838hr">View UI</a>
+        <a href="https://docs.google.com/presentation/d/1Q2V4JWhEEVrPYjsJCF9WG_5v1rZiL_bn/edit?usp=drivesdk&ouid=114900653244216349009&rtpof=true&sd=true">View PPT</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>Responsive personal portfolio using HTML, CSS & JavaScript.</p>
+    </div>
+
+    <div class="card">
+      <h3>Todo App</h3>
+      <p>Task manager with JavaScript functionality.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+
+  <div class="social-icons">
+    <a href="https://www.linkedin.com/in/prijith-kumar-pr-428b2b379/"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/Prijith-prog"><i class="fab fa-github"></i></a>
+    <a href="https://www.instagram.com/prxjxth"><i class="fab fa-instagram"></i></a>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
